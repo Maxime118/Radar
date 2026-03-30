@@ -1,0 +1,29 @@
+name,ring,quadrant,isNew,description
+Java,adopt,languages & frameworks,FALSE,"Used this the most across backend labs, know it well by now."
+TypeScript,adopt,languages & frameworks,FALSE,"Makes JS a lot less painful, hard to go back once you use it."
+SQL,adopt,languages & frameworks,FALSE,"Did a lot of this in database labs, comfortable with most of it."
+JavaScript,adopt,languages & frameworks,FALSE,Still the base for everything frontend even if I prefer TypeScript.
+Spring Boot,adopt,languages & frameworks,FALSE,"Built REST APIs with JWT and JPA, takes a while to click but it does."
+React,adopt,languages & frameworks,FALSE,"Used for all frontend labs, hooks and context make sense to me now."
+Next.js,trial,languages & frameworks,FALSE,The server vs client component split still trips me up sometimes.
+PostgreSQL,adopt,platforms,FALSE,"Main database we used, did replication, triggers, functions and more."
+Linux (Ubuntu),adopt,platforms,FALSE,"All server labs run on Ubuntu, more comfortable here than Windows for this stuff."
+Docker,trial,platforms,FALSE,"Used Compose for multi-container setups, networking still confuses me sometimes."
+Kali Linux,trial,platforms,FALSE,Good for cybersecurity labs but wouldn't use it as a daily OS.
+VirtualBox,trial,platforms,FALSE,"Runs VMs fine, setting up Guest Additions was annoying but got there."
+Git,adopt,tools,FALSE,"Use this for everything, second nature at this point."
+Apache,adopt,tools,FALSE,"Configured virtual hosts, basic auth and PHP across multiple labs."
+tshark,trial,tools,FALSE,"Learned the key one-liners for the exam, useful once you know the flags."
+BIND9,trial,tools,FALSE,"Set up DNS zones for labs, debugging the config was a real pain."
+Postfix / Dovecot,trial,tools,FALSE,"Set up a mail stack with TLS, took ages to configure but learned a lot."
+nftables,trial,tools,TRUE,Cleaner than iptables but the docs are harder to find.
+iptables / ip6tables,hold,tools,FALSE,"Messy syntax and basically legacy at this point, nftables is better."
+TryHackMe,trial,tools,FALSE,"Did a bunch of rooms for the cybersecurity course, good for hands-on practice."
+acme.sh,assess,tools,FALSE,"Used it to get Let's Encrypt certs working, setup was fiddly."
+FreeRADIUS,assess,tools,TRUE,"Only touched this in one lab, don't feel like I fully got it yet."
+JWT Authentication,adopt,techniques,FALSE,"Implemented in Spring Boot with HttpOnly cookies, makes sense to me now."
+HTTPS / TLS,adopt,techniques,FALSE,"Set this up on Apache and for the mail server, understand how certs work."
+SQL Transactions,adopt,techniques,FALSE,"Covered ACID and isolation levels in database labs, solid on this now."
+Logical Replication (PostgreSQL),trial,techniques,TRUE,Covered in class but couldn't practice it much from home.
+Foreign Data Wrappers (FDW),trial,techniques,TRUE,Used postgres_fdw in labs but didn't get much practice outside of school.
+DNSSEC,assess,techniques,FALSE,Set it up in the BIND9 lab but the key signing steps are easy to mess up.
