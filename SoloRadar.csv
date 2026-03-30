@@ -1,0 +1,8 @@
+name,ring,quadrant,isNew,description
+Continuous Deployment,adopt,techniques,TRUE,Every change that passes tests goes straight to production with no manual deploy step. Essential for keeping an e-commerce platform moving fast.
+Canary Releases,adopt,techniques,FALSE,Push a new version to 1% of users first to catch issues before rolling out to everyone. Saves a lot of pain during peak sales periods.
+Testcontainers,adopt,languages & frameworks,TRUE,Spins up real Docker containers during tests so you test against an actual database instead of a mock. Catches way more bugs.
+OpenTelemetry,trial,platforms,TRUE,Collects traces metrics and logs from all services in one standard format. Vendor-agnostic alternative to Datadog or New Relic.
+GitHub Copilot,trial,tools,TRUE,AI coding assistant useful for writing Dockerfiles and pipeline configs faster. Stay critical of what it generates though.
+K9s,trial,tools,FALSE,Terminal UI for managing Kubernetes. Way faster than typing kubectl commands every time.
+LangChain,assess,languages & frameworks,FALSE,Framework for building LLM apps. Too complex for most use cases and not useful for a DevOps pipeline specifically.
